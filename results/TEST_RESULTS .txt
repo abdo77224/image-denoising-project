@@ -1,0 +1,18 @@
+DRANet: 1,613,910 paramètres entraînables
+MWDCNN: 5,182,681 paramètres entraînables
+DCANet: 1,383,827 paramètres entraînables
+test_backward_and_optimizer (test_models.TestModels.test_backward_and_optimizer) ... /usr/local/lib/python3.13/dist-packages/pytorch_wavelets/dtcwt/coeffs.py:7: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import resource_stream
+ok
+test_db3_reconstruction (test_models.TestModels.test_db3_reconstruction) ... ok
+test_default_configs (test_models.TestModels.test_default_configs) ... ok
+test_dilations_and_sharing (test_models.TestModels.test_dilations_and_sharing) ... ok
+test_dynamic_batch_independence (test_models.TestModels.test_dynamic_batch_independence) ... ok
+test_forward_odd_and_tiny_rgb_gray (test_models.TestModels.test_forward_odd_and_tiny_rgb_gray) ... ok
+test_haar_perfect_reconstruction (test_models.TestModels.test_haar_perfect_reconstruction) ... ok
+test_web_shapes (test_models.TestModels.test_web_shapes) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 12.696s
+
+OK
